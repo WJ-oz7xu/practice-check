@@ -1,0 +1,4 @@
+streamlit==1.42.2
+librosa==0.10.2.post1
+numpy==1.26.4
+soundfile==0.12.1

@@ -1,0 +1,56 @@
+{
+  "slug": "a_minor_harmonic_descending",
+  "title": "A Minor Harmonic One-Octave Descending",
+  "tempo_bpm": 60,
+  "description": "An A harmonic minor descent for checking the raised leading tone on the way back down.",
+  "notes": [
+    {
+      "note_name": "A4",
+      "midi": 69,
+      "start_sec": 0.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "G#4",
+      "midi": 68,
+      "start_sec": 1.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "F4",
+      "midi": 65,
+      "start_sec": 2.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "E4",
+      "midi": 64,
+      "start_sec": 3.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "D4",
+      "midi": 62,
+      "start_sec": 4.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "C4",
+      "midi": 60,
+      "start_sec": 5.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "B3",
+      "midi": 59,
+      "start_sec": 6.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "A3",
+      "midi": 57,
+      "start_sec": 7.0,
+      "duration_sec": 1.0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "c_major_one_octave_scale",
+  "title": "C Major One-Octave Ascending",
+  "tempo_bpm": 60,
+  "description": "A one-octave ascending C major scale for checking steady stepwise motion across a longer line.",
+  "notes": [
+    {
+      "note_name": "C4",
+      "midi": 60,
+      "start_sec": 0.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "D4",
+      "midi": 62,
+      "start_sec": 1.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "E4",
+      "midi": 64,
+      "start_sec": 2.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "F4",
+      "midi": 65,
+      "start_sec": 3.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "G4",
+      "midi": 67,
+      "start_sec": 4.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "A4",
+      "midi": 69,
+      "start_sec": 5.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "B4",
+      "midi": 71,
+      "start_sec": 6.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "C5",
+      "midi": 72,
+      "start_sec": 7.0,
+      "duration_sec": 1.0
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "c_major_five_note_descending",
+  "title": "C Major Five-Note Descending",
+  "tempo_bpm": 60,
+  "description": "A short descending C major pattern for checking even control from G4 back to C4.",
+  "notes": [
+    {
+      "note_name": "G4",
+      "midi": 67,
+      "start_sec": 0.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "F4",
+      "midi": 65,
+      "start_sec": 1.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "E4",
+      "midi": 64,
+      "start_sec": 2.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "D4",
+      "midi": 62,
+      "start_sec": 3.0,
+      "duration_sec": 1.0
+    },
+    {
+      "note_name": "C4",
+      "midi": 60,
+      "start_sec": 4.0,
+      "duration_sec": 1.0
+    }
+  ]
+}
